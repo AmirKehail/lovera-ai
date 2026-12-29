@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lovera turns your most meaningful moments into personalized cinematic films powered by AI. Love stories, weddings, family memories and more.">
+<meta name="theme-color" content="#160f17">
+<title>Lovera — Your Life. Your Story. Your Movie.</title> <!-- أيقونة علامة التبويب (Favicon) -->
+<link rel="icon" type="image/png" href="assets/logolovera.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#130e14;--panel:#211720;--cream:#f7eee8;--muted:#c4b3bb;--gold:#d8b58b;--rose:#e58da5;--line:rgba(255,255,255,.13)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+header{position:absolute;z-index:5;top:0;left:0;width:100%;border-bottom:1px solid var(--line)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:"Playfair Display",serif;font-size:32px;letter-spacing:.5px}.brand span{color:var(--rose)}.links{display:flex;gap:30px;color:#eee0e4;font-size:13px}.navbtn,.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:3px;background:linear-gradient(110deg,#e9c99f,#c991a5);color:#24151d;font-weight:700;font-size:13px;letter-spacing:.3px;border:0;cursor:pointer}
+.hero{min-height:760px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(15,9,16,.92),rgba(15,9,16,.48)),url('assets/loveraback.jpeg') center/cover}
+.step-img{width:100%;aspect-ratio:4/3;max-height:165px;object-fit:cover;object-position:center 25%;border-radius:8px;border:1px solid var(--line);margin-bottom:14px;display:block}
+.services-five {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.services-five .card-img {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+}
+.card-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:9px}
+.card-top h3{margin:0}
+.price-tag{flex-shrink:0;color:var(--gold);font-family:"Playfair Display",serif;font-size:20px;font-weight:700;white-space:nowrap}
+.price-tag span{color:var(--muted);font-family:"DM Sans",sans-serif;font-size:12px;font-weight:500}
+
+section{padding:100px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 48px}.section-head h2{font:500 clamp(34px,5vw,50px)/1.15 "Playfair Display",serif;margin:14px 0}.section-head p{color:var(--muted);line-height:1.8}.services{background:#1a131b}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:.25s}.card:hover{transform:translateY(-5px);border-color:rgba(229,141,165,.6)}.card-img{height:205px;background-size:cover;background-position:center;position:relative}.card-img:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,12,19,.45),transparent)}.card-body{padding:24px}.card h3{font:600 23px "Playfair Display",serif;margin:0 0 9px}.card p{font-size:13px;color:var(--muted);line-height:1.7;min-height:45px}.text-link{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.about-image{min-height:480px;background:url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=85') center/cover;position:relative}.about-image:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.55)}.about-copy h2{font:500 clamp(36px,5vw,52px)/1.15 "Playfair Display",serif}.about-copy p{color:var(--muted);line-height:1.9}.statline{display:flex;gap:30px;margin-top:30px}.stat strong{display:block;font:26px "Playfair Display",serif;color:var(--gold)}.stat span{font-size:11px;color:var(--muted)}
+.steps{background:#1a131b}.step-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.step{border-top:1px solid var(--gold);padding-top:22px}.num{font:30px "Playfair Display",serif;color:var(--rose)}.step h3{font:21px "Playfair Display",serif}.step p{font-size:13px;color:var(--muted);line-height:1.7}
+.gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:14px}.gallery-item{min-height:260px;background-size:cover;background-position:center;position:relative;display:flex;align-items:end;padding:20px}.gallery-item:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.72),transparent 65%)}.gallery-item span{z-index:1;font:22px "Playfair Display",serif}
+.cta{background:linear-gradient(100deg,rgba(19,10,18,.9),rgba(19,10,18,.68)),url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=2000&q=85') center/cover;text-align:center}.cta h2{font:500 clamp(36px,5vw,56px) "Playfair Display",serif;max-width:760px;margin:15px auto}.cta p{color:#e0d3d8;margin-bottom:30px}
+.order{background:#1a131b}.form{max-width:760px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:8px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#e7d8df}.field input,.field select,.field textarea{width:100%;padding:14px;background:#120d13;border:1px solid var(--line);color:var(--cream);font:14px "DM Sans",sans-serif;border-radius:2px}.field textarea{min-height:110px;resize:vertical}.form-note{grid-column:1/-1;color:var(--muted);font-size:11px;line-height:1.6}
+footer{padding:35px 0;border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;color:var(--muted);font-size:12px}.foot .brand{color:var(--cream)}
+@media(max-width:800px){.links{display:none}.hero{min-height:700px}.grid{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr;gap:35px}.about-image{min-height:350px}.step-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-item:first-child{grid-column:1/-1}}
+@media(max-width:520px){section{padding:72px 0}.nav{height:70px}.brand{font-size:27px}.navbtn{padding:11px 13px;font-size:11px}.hero h1{font-size:49px}.grid{grid-template-columns:1fr}.step-grid{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:1fr}.gallery-item:first-child{grid-column:auto}.form{grid-template-columns:1fr}.field.full,.form-note{grid-column:auto}.foot{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">Lovera<span>♥</span></a><nav class="links"><a href="#services">Experiences</a><a href="#how">How It Works</a><a href="#gallery">Our Style</a><a href="#order">Contact</a></nav><a class="navbtn" href="#order">Create Your Film</a></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="hero-content"><div class="eyebrow">A story worth remembering</div><h1>Your Life.<br>Your Story.<br><em>Your Movie.</em></h1><p>We turn your most meaningful moments into cinematic films made just for you. Personal stories, beautifully reimagined with the magic of AI.</p><div class="hero-actions"><a class="btn" href="#order">Create Your Movie&nbsp; →</a><a class="btn-outline" href="#services">Explore Experiences</a></div><div class="hero-note">PERSONALIZED AI FILMS &nbsp;·&nbsp; MADE WITH HEART</div></div></div></section>
+<section class="services" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">Choose your moment</div><h2>Every occasion has a story.</h2><p>From the beginning of a love story to the milestones that make a family, we'll help you turn a moment into a movie.</p></div><div class="grid services-five">
+
+<article class="card"><div class="card-img" style="background-image:url('assets/love-story.jpeg')"></div><div class="card-body"><div class="card-top"><h3>Love Story Films</h3><span class="price-tag">$120<span>/min</span></span></div><p>Your journey together, transformed into a cinematic love story.</p><a class="text-link" href="#order" data-service="Love Story Film">Create your story →</a></div></article>
+
+<article class="card"><div class="card-img" style="background-image:url('assets/save-date.jpeg')"></div><div class="card-body"><div class="card-top"><h3>Save the Date Videos</h3><span class="price-tag">$100<span>/min</span></span></div><p>An enchanting animated announcement for your special wedding day.</p><a class="text-link" href="#order" data-service="Save the Date Film">Create your story →</a></div></article>
+
+<article class="card"><div class="card-img" style="background-image:url('assets/boy-or-g.jpeg')"></div><div class="card-body"><div class="card-top"><h3>Gender Reveal Videos</h3><span class="price-tag">$75<span>/min</span></span></div><p>Capture the magical moment you share your baby's gender with the world.</p><a class="text-link" href="#order" data-service="Gender Reveal Film">Create your story →</a></div></article>
+
+<article class="card"><div class="card-img" style="background-image:url('assets/baby.jpeg')"></div><div class="card-body"><div class="card-top"><h3>Pregnancy Announcements</h3><span class="price-tag">$75<span>/min</span></span></div><p>Share your beautiful news with a heartwarming cinematic reveal.</p><a class="text-link" href="#order" data-service="Pregnancy Announcement">Create your story →</a></div></article>
+
+<article class="card"><div class="card-img" style="background-image:url('assets/Spe.jpeg')"></div><div class="card-body"><div class="card-top"><h3>Special Moments & Memories</h3><span class="price-tag">$120<span>/min</span></span></div><p>Anniversaries, family gatherings, and milestones made to treasure forever.</p><a class="text-link" href="#order" data-service="Special Moments Film">Create your story →</a></div></article>
+
+</div></div></section>
+
+
+<section><div class="wrap about-grid"><div class="about-image"></div><div class="about-copy"><div class="eyebrow">The art of your memories</div><h2>Not just a film.<br>A feeling you can replay.</h2><p>At Lovera, we believe every life has moments that deserve the big-screen treatment. Share your photos, your story, and the details that matter. We'll shape them into a personalized cinematic experience with the help of AI and creative storytelling.</p><p>Made for gifting. Made for celebrating. Made to be watched again and again.</p><div class="statline"><div class="stat"><strong>100%</strong><span>PERSONALIZED</span></div><div class="stat"><strong>Made</strong><span>WITH HEART</span></div><div class="stat"><strong>Yours</strong><span>TO TREASURE</span></div></div></div></div></section>
+<section class="steps" id="how"><div class="wrap"><div class="section-head"><div class="eyebrow">Simple, thoughtful, personal</div><h2>Your story, in four steps.</h2><p>Creating your own movie is easy. You bring the memories; we'll help bring them to life.</p></div><div class="step-grid"><div class="step"><img class="step-img" src="assets/tellus.jpeg" alt="Tell us your story"><div class="num">01</div><h3>Tell us your story</h3><p>Choose an occasion and share the moments you want to celebrate.</p></div><div class="step"><img class="step-img" src="assets/share.jpeg" alt="Share your photos"><div class="num">02</div><h3>Share your photos</h3><p>Send your favorite photos and any details you'd love us to include.</p></div><div class="step"><img class="step-img" src="assets/wecreat.jpeg" alt="We create your film"><div class="num">03</div><h3>We create your film</h3><p>Our creative process turns your story into a personalized AI-powered film.</p></div><div class="step"><img class="step-img" src="assets/enjoy.jpeg" alt="Enjoy the moment"><div class="num">04</div><h3>Enjoy the moment</h3><p>Receive your finished movie and share a memory that feels truly yours.</p></div></div></div></section>
+<section id="gallery"><div class="wrap"><div class="section-head"><div class="eyebrow">A glimpse of the magic</div><h2>Stories, told beautifully.</h2><p>Explore the visual world of Lovera. Your own film will be created around your unique story.</p></div><div class="gallery-grid"><div class="gallery-item" style="background-image:url('assets/love-story.jpeg')"><span>Once upon a love</span></div><div class="gallery-item" style="background-image:url('assets/Lovera_\ Cinematic\ Love\ Stories.png')"><span>Forever begins</span></div><div class="gallery-item" style="background-image:url('assets/Spe.jpeg')"><span>Family, always</span></div></div></div></section>
+<section class="cta"><div class="wrap"><div class="eyebrow">Your moment deserves more</div><h2>Make a memory that moves you.</h2><p>Let's turn your favorite moments into a film you'll treasure.</p><a class="btn" href="#order">Start Your Lovera Film&nbsp; →</a></div></section>
+<section class="order" id="order"><div class="wrap"><div class="section-head"><div class="eyebrow">Let's create something personal</div><h2>Tell us what you're celebrating.</h2><p>Share a few details and we'll help you take the first step toward your own Lovera film.</p></div><form class="form" id="orderForm">
+<div class="field full"><button class="btn" type="submit">Send My Request via WhatsApp&nbsp; →</button></div>
+<div class="form-note">By sending your request, you agree that Lovera may contact you about your enquiry. Please share photos privately through WhatsApp after we discuss your project.</div>
+</form></div></section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#">Lovera<span>♥</span></a><div>Your Life. Your Story. Your Movie.</div><div>Dubai, UAE · © <span id="year"></span> Lovera</div></div></footer>
+<script>
+/* International format, digits only, NO 00 or + */
+const WHATSAPP_NUMBER = "972597204440";
+
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+document.querySelectorAll('[data-service]').forEach(link => {
+  link.addEventListener('click', () => {
+    const serviceEl = document.getElementById('service');
+    if (serviceEl) serviceEl.value = link.dataset.service;
+  });
+});
+
+const orderForm = document.getElementById('orderForm');
+if (orderForm) {
+  orderForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const cleanNumber = WHATSAPP_NUMBER.replace(/\D/g, '');
+    if (!cleanNumber || WHATSAPP_NUMBER.includes('X')) {
+      alert('The website design is ready. Add your real WhatsApp number in the WHATSAPP_NUMBER setting before accepting orders.');
+      return;
+    }
+
+    const v = id => (document.getElementById(id)?.value || '').trim();
+    const lines = [
+      "Hello Lovera! I'd like to enquire about a personalized film.",
+      "",
+      `Name: ${v('name')}`,
+      `WhatsApp: ${v('phone')}`,
+      `Email: ${v('email') || 'Not provided'}`,
+      `Service: ${v('service')}`,
+      "Rate: $100/min",
+      `Story: ${v('story') || 'Not provided'}`
+    ];
+
+    const url = `https://wa.me/${cleanNumber}?text=${encodeURIComponent(lines.join('\n'))}`;
+    window.location.href = url;
+  });
+}
+</script>
+
+</body></html>
